@@ -49,6 +49,15 @@ header img[src*="AJAS-Website-Heading" i] {
   object-fit: contain !important;
 }
 
+/* Same wordmark on the sign-in screen (not inside <header>): without a cap
+   it renders at full viewport width and runs off both edges. */
+img[src*="AJAS-Website-Heading" i]:not(header img) {
+  width: min(420px, 80vw) !important;
+  max-width: 80vw !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
 /* ——— Entry list / grid cards: image fills the full media area ——— */
 /* Sveltia uses various class names across versions; cover common patterns. */
 [class*="entry-list"] img,

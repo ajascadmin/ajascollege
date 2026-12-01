@@ -26,7 +26,7 @@ backend:
   repo: ajascadmin/ajascollege
   branch: main
   # Custom auth Worker — password form, then GitHub token (never api.netlify.com)
-  base_url: https://ajas-cms-auth.ajascadmin.workers.dev
+  base_url: https://ajas-cms-auth.aathif394.workers.dev
   auth_endpoint: auth
   commit_messages:
     create: "Add {{collection}} “{{slug}}”"
@@ -47,10 +47,10 @@ asset_collections:
     media_folder: /public/assets/uploads
     public_folder: /assets/uploads
 
-site_url: https://ajascollege.pages.dev
-display_url: https://ajascollege.pages.dev
+site_url: https://ajascollege.ac.in
+display_url: https://ajascollege.ac.in
 logo:
-  src: https://ajascollege.pages.dev/assets/uploads/2024/01/AJAS-Website-Heading-Last.svg
+  src: https://ajascollege.ac.in/assets/uploads/2024/01/AJAS-Website-Heading-Last.svg
 
 slug:
   encoding: ascii
