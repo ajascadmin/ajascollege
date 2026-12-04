@@ -128,13 +128,13 @@ collections:
       - { label: Headline, name: title, widget: string }
       - { label: Date, name: date, widget: datetime, format: YYYY-MM-DD, time_format: false, default: "{{now}}" }
       - { label: "Main photo", name: image, widget: image, required: false, choose_url: true, hint: "Shown at the top of the post and on the list page." }
-      - { label: "Story", name: body, widget: markdown, hint: "Write it like a Word document — headings, bold, lists. Please don't paste HTML code or photo dumps here; use the Photo gallery below." }
+      - { label: "Story (optional)", name: body, widget: markdown, required: false, hint: "Optional. Write it like a Word document — headings, bold, lists. Please don't paste HTML code or photo dumps here; use the Photo gallery below." }
       - label: "Photo gallery (optional)"
         name: gallery
-        widget: list
+        widget: image
+        multiple: true
         required: false
-        hint: "Extra photos, shown as a grid under the story. Click a photo on the site to enlarge it."
-        field: { label: Photo, name: image, widget: image }
+        hint: "Extra photos, shown as a grid under the story. You can select or drop many photos at once. Click a photo on the site to enlarge it."
       - label: "Video (optional)"
         name: videos
         widget: list
