@@ -1,7 +1,7 @@
 ---
 permalink: /event/cookinova-2026/
 title: COOKINOVA 2026
-date: 2026-12-07
+date: 2026-12-04
 image: /assets/uploads/WhatsApp Image 2026-12-04 at 3.36.39 PM.jpeg
 gallery:
   - /assets/uploads/WhatsApp Image 2026-12-04 at 3.36.39 PM (1).jpeg
